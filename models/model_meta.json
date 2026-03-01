@@ -1,0 +1,5 @@
+{
+  "model_type": "LGBMRegressor",
+  "metric": "RMSLE",
+  "competition": "Recruit Restaurant Visitor Forecasting"
+}
